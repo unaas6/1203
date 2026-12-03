@@ -12,4 +12,4 @@
 - `images/`: 로고, 대표 이미지, 작업물 미리보기 이미지
 
 ※ 작업물 미리보기는 실제 과제 화면 캡처가 아닌 설명용 벡터 일러스트입니다.
-※ 현재 HTML에 제공된 GitHub 주소(`kimhanshin.github.io`)와 결과물 링크를 그대로 유지했습니다. 본인 저장소 주소가 다르면 `index.html`의 canonical, Open Graph URL 및 링크를 실제 주소로 수정하세요.
+※ 현재 배포 주소는 `https://unaas6.github.io/1203/`로 설정했습니다. 결과물 링크는 원래 제공된 주소를 유지했습니다.

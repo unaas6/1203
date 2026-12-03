@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>박세은의 포트폴리오</title>
+  <meta name="description" content="한신대 AI·SW계열 1학년이 만든 첫 웹사이트입니다.">
+
+  <!-- 검색엔진 설정 -->
+  <link rel="canonical" href="https://unaas6.github.io/1203/">
+
+  <!-- SNS 공유 설정 -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="박세은의 포트폴리오">
+  <meta property="og:description" content="한신대 AI·SW계열 1학년이 만든 첫 웹사이트입니다.">
+  <meta property="og:image" content="https://kimhanshin.github.io/images/og-image.svg">
+  <meta property="og:url" content="https://unaas6.github.io/1203/">
+  <meta property="og:site_name" content="박세은의 포트폴리오">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://unaas6.github.io/1203/images/og-image.svg">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="박세은의 포트폴리오 홈">
+      <img src="images/logo.svg" alt="" class="logo">
+      <span>SE EUN'S PORTFOLIO</span>
+    </a>
+    <nav aria-label="주요 메뉴">
+      <a href="#projects">작업물</a>
+      <a href="#skills">사용 기술</a>
+      <a href="about.html">소개</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">WEB PROGRAMMING · 2026</p>
+        <h1>박세은의<br><span>포트폴리오</span></h1>
+        <p class="hero-description">
+          배우고, 만들고, 직접 구현한 웹프로그래밍 결과물을 모았습니다.
+          HTML·CSS·JavaScript로 완성한 한 학기의 기록입니다.
+        </p>
+        <a class="primary-link" href="https://kimhanshin.github.io/web-semester/" target="_blank" rel="noopener">
+          한 학기 결과물 보기 <span aria-hidden="true">↗</span>
+        </a>
+      </div>
+      <div class="hero-art">
+        <img src="images/portfolio-hero.svg" alt="웹 화면과 코드 창을 표현한 포트폴리오 일러스트">
+      </div>
+      <div class="hero-index" aria-hidden="true">01 / PORTFOLIO</div>
+    </section>
+
+    <section class="section projects" id="projects">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">SELECTED WORK</p>
+          <h2>만든 것</h2>
+        </div>
+        <p>수업에서 배운 내용을 바탕으로<br>직접 구성하고 구현한 작업입니다.</p>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card">
+          <img src="images/project-profile.svg" alt="나의 소개 카드 웹페이지 미리보기">
+          <div class="project-info">
+            <span class="project-number">01 / HTML · CSS</span>
+            <h3>나의 소개 카드</h3>
+            <p>시맨틱 HTML과 CSS를 활용해 개인 정보를 정리한 소개 페이지</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="images/project-responsive.svg" alt="반응형 카드 목록 웹페이지 미리보기">
+          <div class="project-info">
+            <span class="project-number">02 / FLEXBOX · GRID</span>
+            <h3>반응형 카드 목록</h3>
+            <p>화면 크기에 따라 카드 배치가 달라지는 반응형 레이아웃</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="images/project-grades.svg" alt="우리 반 성적표 JavaScript 과제 미리보기">
+          <div class="project-info">
+            <span class="project-number">03 / JAVASCRIPT</span>
+            <h3>우리 반 성적표</h3>
+            <p>배열과 DOM을 이용해 학생 성적 데이터를 화면에 표시</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <img src="images/project-todo.svg" alt="할 일 목록 앱 JavaScript 과제 미리보기">
+          <div class="project-info">
+            <span class="project-number">04 / JAVASCRIPT</span>
+            <h3>할 일 목록 앱</h3>
+            <p>이벤트 처리로 할 일을 추가하고 관리하는 간단한 앱</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section skills" id="skills">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">TOOLS & TECHNOLOGIES</p>
+          <h2>사용 기술</h2>
+        </div>
+        <p>기초부터 차근차근 익히며<br>웹페이지 제작에 활용했습니다.</p>
+      </div>
+      <div class="skill-list">
+        <div><span>01</span><strong>HTML5</strong><small>시맨틱 마크업</small></div>
+        <div><span>02</span><strong>CSS3</strong><small>Flexbox · Grid · 미디어쿼리</small></div>
+        <div><span>03</span><strong>JavaScript</strong><small>배열 메서드 · DOM · 이벤트</small></div>
+        <div><span>04</span><strong>GitHub Pages</strong><small>웹사이트 배포</small></div>
+      </div>
+    </section>
+
+    <section class="closing">
+      <p class="eyebrow">THANK YOU FOR VISITING</p>
+      <h2>작은 시도들이 모여<br>하나의 결과물이 되었습니다.</h2>
+      <a href="https://kimhanshin.github.io/web-semester/" target="_blank" rel="noopener">결과물 확인하기 ↗</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 박세은의 포트폴리오</p>
+    <span>DESIGNED & BUILT BY SE EUN</span>
+  </footer>
+</body>
+</html>
